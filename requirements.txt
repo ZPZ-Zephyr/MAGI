@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==3.4.1
+osmnx==2.1.1
+shap==0.54.1
+matplotlib==3.10.0
+geopandas==1.2.1
+shapely==2.2.0
+scipy==1.16.3
